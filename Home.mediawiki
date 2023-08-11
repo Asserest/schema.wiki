@@ -1,1 +1,4 @@
-(Working in progress)
+== Asserest configuration script Wiki page ==
+
+Asserest is a testing tools which determining accessibility based on protocol regarding to YAML configuration script.
+
